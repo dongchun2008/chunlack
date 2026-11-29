@@ -16,5 +16,26 @@
   "scope": "private-source-integration-over-pinned-public-heads",
   "scriptSha256": "32f744f7c4ea88000fb52be10f8c4342d51910829c8240772a6a11ecf78d8de6",
   "sourceObjectPublished": false,
-  "sshConnections": 0
+  "sshConnections": 0,
+  "latestLocalRefresh": {
+    "date": "2026-11-30",
+    "scope": "local source integration and tested product equivalence",
+    "snapshotPublicMain": "fcd52003bdf477433984b4395605a9ac41426337",
+    "developmentHeadUnchanged": true,
+    "priorRegressionSource": "dd9ae60bb6d7415f39ffe6df711d79d65237a877",
+    "frozenProductSource": "8ea93dd825913e4e35fb2810472855bb4185c7ed",
+    "productFilesVerifiedThroughSourceBlobsAndEmbeddedAssets": 66,
+    "sourceBlobsVerified": 64,
+    "regressionVsFrozenOnlyDeliveryEvidencePaths": 26,
+    "productBytesIdentical": true,
+    "mainEvidencePathsPreserved": 46,
+    "mergeConflicts": 0,
+    "outgoingObjectsPathAndPatternScanned": 15,
+    "repositoryRegressionRerun": false,
+    "privateArtifactsPushed": false,
+    "sourceRefsChanged": false,
+    "sshConnections": 0,
+    "nativeUnitsCreated": 0,
+    "productionPublished": false
+  }
 }
