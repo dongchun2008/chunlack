@@ -735,6 +735,44 @@
                             "maximumNewUnits": 0,
                             "remoteDispatched": false,
                             "productionPublished": false
+                          },
+                          "readOnlyEvidenceResult": {
+                            "date": "2026-11-30",
+                            "maximumSshAttempts": 1,
+                            "sshAttempts": 1,
+                            "remoteSeconds": 20,
+                            "localSeconds": 35,
+                            "elapsedSeconds": 3.704,
+                            "remoteExitCode": 0,
+                            "observerCgroupAbsent": true,
+                            "observerCgroupEmpty": true,
+                            "observerExitCode": 1,
+                            "observerStdoutBytes": 678,
+                            "observerStderrBytes": 0,
+                            "observerLastPhase": "wait_host",
+                            "observerPrimaryError": "observe_actor_peer_caps",
+                            "observerCleanupErrors": [
+                              "observe_actor_peer_caps",
+                              "outer_scope_scope_populated"
+                            ],
+                            "observerCleanupConfirmed": false,
+                            "parentListed": true,
+                            "parentDescriptionMatched": true,
+                            "parentActiveState": "inactive",
+                            "parentSubState": "dead",
+                            "parentJobPresent": false,
+                            "parentCgroupAbsent": true,
+                            "protectedServiceRecordsCompared": 4,
+                            "protectedServicesUnchanged": true,
+                            "transportClosed": true,
+                            "localSocketCloseWarningObserved": true,
+                            "hostCapabilityMismatchFieldsKnown": false,
+                            "hostUnitCleanupVerifiedByThisCapture": false,
+                            "newLinuxUnits": 0,
+                            "unitActions": 0,
+                            "remoteWrites": 0,
+                            "automaticRetry": false,
+                            "productionPublished": false
                           }
                         }
                       }
