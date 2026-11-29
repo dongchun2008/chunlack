@@ -637,6 +637,35 @@
                         "checksProtectedBaselines": true,
                         "remoteDispatched": false,
                         "productionPublished": false
+                      },
+                      "latestParentJobCaptureResult": {
+                        "date": "2026-11-29",
+                        "readOnlySshAttempts": 1,
+                        "remoteLimitSeconds": 20,
+                        "localLimitSeconds": 35,
+                        "localElapsedSeconds": 3.455,
+                        "remoteExitCode": 0,
+                        "linesExamined": 2,
+                        "windowMatchedLines": 1,
+                        "observerGenerationVerified": true,
+                        "managerRecordedSliceCreated": true,
+                        "managerJobType": "start",
+                        "managerJobResult": "done",
+                        "managerJobNumberVerifiedPrivately": true,
+                        "offsetFromObserverProcessStartMicroseconds": 6080549,
+                        "microsecondsBeforeObserverProcessExit": 5501214,
+                        "parentListed": false,
+                        "parentCgroupAbsent": true,
+                        "observerReceivedJobSignalUnverified": true,
+                        "parentDeadlineClockStartUnverified": true,
+                        "protectedServicesUnchanged": true,
+                        "transportClosed": true,
+                        "localSocketCloseWarningObserved": true,
+                        "newLinuxUnits": 0,
+                        "remoteWrites": 0,
+                        "unitActions": 0,
+                        "automaticRetry": false,
+                        "productionPublished": false
                       }
                     }
                   }
