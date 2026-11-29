@@ -718,7 +718,24 @@
                           "sdkThreadExited": true,
                           "proofCreated": false,
                           "nativeCompatibilityVerified": false,
-                          "productionPublished": false
+                          "productionPublished": false,
+                          "readOnlyEvidenceCandidate": {
+                            "fixtureTestsPassed": 7,
+                            "localEndpointVerifiedInactive": true,
+                            "boundReceiptFiles": 5,
+                            "legacyDiagnosticRejectsValidLaterPhaseInFixture": true,
+                            "observedNativeActorPhaseKnown": false,
+                            "exactFailedObserverGenerationRequired": true,
+                            "observerLogsOnly": true,
+                            "maximumBytesPerLog": 8192,
+                            "parentLookupDoesNotLoadUnit": true,
+                            "maximumSshAttempts": 1,
+                            "remoteSeconds": 20,
+                            "localSeconds": 35,
+                            "maximumNewUnits": 0,
+                            "remoteDispatched": false,
+                            "productionPublished": false
+                          }
                         }
                       }
                     }
