@@ -805,7 +805,36 @@
                             "nativeCompatibilityVerified": false,
                             "productionPublished": false,
                             "sshAttemptsForLocalCandidate": 0,
-                            "newLinuxUnits": 0
+                            "newLinuxUnits": 0,
+                            "sameConnectionEvidenceCandidate": {
+                              "date": "2026-11-30",
+                              "scope": "local-only-inactive-candidate",
+                              "earlierRemoteFailureReplayedOffline": true,
+                              "oldReaderReproducedObserverFailureBinding": true,
+                              "acceptedExistingFrame": {
+                                "phase": "wait_host",
+                                "code": "observe_actor_peer_caps",
+                                "stdoutBytes": 678,
+                                "stderrBytes": 0
+                              },
+                              "existingCreateParentDeadlinePairsRetained": true,
+                              "wrongPhaseErrorPairsAndUntrustedContextRejected": true,
+                              "diagnosticCannotProveNativeCompatibilityOrProductionReadiness": true,
+                              "diagnosticChecksPassed": 5,
+                              "packagedHostLaunchChecksPassed": 5,
+                              "actualCarrierClosureRevalidated": true,
+                              "outerFilesRehashed": 169,
+                              "largestCommandBytes": 65338,
+                              "commandLimitBytes": 65536,
+                              "sameConnectionOnly": true,
+                              "conditionalAfterObserverFailure": true,
+                              "maximumDiagnosticRemoteSeconds": 20,
+                              "inactiveEntryVerified": true,
+                              "remoteActionsDispatched": 0,
+                              "newLinuxUnits": 0,
+                              "nativeCompatibilityVerified": false,
+                              "productionPublished": false
+                            }
                           }
                         }
                       }
