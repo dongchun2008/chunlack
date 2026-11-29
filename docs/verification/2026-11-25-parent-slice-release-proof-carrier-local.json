@@ -833,7 +833,26 @@
                               "remoteActionsDispatched": 0,
                               "newLinuxUnits": 0,
                               "nativeCompatibilityVerified": false,
-                              "productionPublished": false
+                              "productionPublished": false,
+                              "operatorLocalAcceptanceAudit": {
+                                "date": "2026-11-30",
+                                "scope": "local release operator and evidence audit",
+                                "lifecycleTestsPassed": 8,
+                                "realLocalPackageWithMockedDriverTestsPassed": 4,
+                                "phaseOrderAndOneShotGuardChecked": true,
+                                "staleCapacityAndRefreshFailureStopBeforeNative": true,
+                                "unchangedInactiveApprovalAndActivationByteBindingChecked": true,
+                                "singleDriverExecutionAndOriginalTimeLimitChecked": true,
+                                "nonzeroDriverExitRejected": true,
+                                "watchReceiptDigestMismatchRejected": true,
+                                "missingParentReleaseRejected": true,
+                                "positiveCaseUsesMockedDriverEvidence": true,
+                                "entryRetainedInactiveAfterRecheck": true,
+                                "nativeAttemptDispatched": false,
+                                "nativeCompatibilityVerified": false,
+                                "publicationAuthorized": false,
+                                "productionPublished": false
+                              }
                             }
                           }
                         }
