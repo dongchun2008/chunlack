@@ -686,7 +686,40 @@
                         "proofInputsVerified": true,
                         "nativeEntryVerifiedInactive": true,
                         "sshAttempts": 0,
-                        "productionPublished": false
+                        "productionPublished": false,
+                        "nativeResult": {
+                          "capacityRefreshAccepted": true,
+                          "readOnlyRefreshSshAttempts": 1,
+                          "nativeSshAttempts": 1,
+                          "automaticRetry": false,
+                          "nativeExitCode": 1,
+                          "nativeElapsedSeconds": 40.624,
+                          "completedPhases": [
+                            "after",
+                            "before",
+                            "receiver",
+                            "setup"
+                          ],
+                          "setupCompleted": true,
+                          "setupCleanupConfirmed": true,
+                          "setupScopeEmptyConfirmed": true,
+                          "watchExitCode": 1,
+                          "watchPrimaryError": "observe_actor_normal_exit",
+                          "watchCleanupError": "watch_parent_release_unbound",
+                          "parentReleaseVerified": false,
+                          "observerFailureCaptureAttempted": true,
+                          "observerFailureCaptureSameConnection": true,
+                          "observerFailureCaptureAccepted": false,
+                          "observerFailureCaptureReaderError": "observer_failure_binding",
+                          "observerInnerFailureIdentified": false,
+                          "protectedServiceRecordsCompared": 4,
+                          "protectedServicesUnchanged": true,
+                          "transportClosed": true,
+                          "sdkThreadExited": true,
+                          "proofCreated": false,
+                          "nativeCompatibilityVerified": false,
+                          "productionPublished": false
+                        }
                       }
                     }
                   }
