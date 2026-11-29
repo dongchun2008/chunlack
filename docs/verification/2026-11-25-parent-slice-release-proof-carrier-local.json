@@ -666,6 +666,27 @@
                         "unitActions": 0,
                         "automaticRetry": false,
                         "productionPublished": false
+                      },
+                      "signalMatchCorrection": {
+                        "date": "2026-11-29",
+                        "systemdSource": "https://github.com/systemd/systemd-stable/blob/v255.4/src/libsystemd/sd-bus/bus-message.c#L4057-L4110",
+                        "jobRemovedSource": "https://github.com/systemd/systemd-stable/blob/v255.4/src/core/dbus-job.c#L250-L274",
+                        "existingFilterIndexesArgumentPastUnsupportedUint32": true,
+                        "originalFailureReproducedUsingSourceBehaviorModel": "parent_job_job_result_deadline",
+                        "filteredHeadersRetained": true,
+                        "exactUnitCheckedInCallback": true,
+                        "foreignUnitsIgnored": true,
+                        "matchingJobIdPathAndDoneRequired": true,
+                        "deadlineAndPollLimitsUnchanged": true,
+                        "packedTestsPassed": 7,
+                        "packetMembers": 170,
+                        "observerAssets": 11,
+                        "bridgeInputFiles": 13,
+                        "maximumCommandBytes": 65338,
+                        "proofInputsVerified": true,
+                        "nativeEntryVerifiedInactive": true,
+                        "sshAttempts": 0,
+                        "productionPublished": false
                       }
                     }
                   }
