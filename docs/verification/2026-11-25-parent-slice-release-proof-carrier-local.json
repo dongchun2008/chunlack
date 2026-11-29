@@ -773,6 +773,39 @@
                             "remoteWrites": 0,
                             "automaticRetry": false,
                             "productionPublished": false
+                          },
+                          "hostLaunchCapabilityCandidate": {
+                            "date": "2026-11-30",
+                            "scope": "local-only-inactive-candidate",
+                            "recordedObserverPhase": "wait_host",
+                            "recordedObserverError": "observe_actor_peer_caps",
+                            "previousReducedProfileLinuxComparison": {
+                              "withoutFlagEffectiveAndPermittedHex": "0x6b",
+                              "withFlagEffectiveAndPermittedHex": "0xeb",
+                              "boundaryHex": "0xeb",
+                              "actualHostValuesCaptured": false
+                            },
+                            "localRedReproducedMissingFlag": true,
+                            "localTargetedChecksPassed": 5,
+                            "fixedControlProcessUid": 0,
+                            "fixedControlProcessGid": 0,
+                            "onlyHostLaunchFlagAdded": "no-setuid",
+                            "otherTypedStartPropertiesIdentical": true,
+                            "exactCapabilityPolicyRetained": true,
+                            "previousLauncherBytesRejected": true,
+                            "proofInputsVerifiedWithSyntheticMaterials": true,
+                            "historicalProofReaderRejected": true,
+                            "hostArchiveMembers": 161,
+                            "outerPacketMembers": 170,
+                            "outerFilesRehashed": 169,
+                            "largestCommandBytes": 65338,
+                            "commandLimitBytes": 65536,
+                            "observerFailureReaderStillLimitedToCreateParent": true,
+                            "inactiveEntryVerified": true,
+                            "nativeCompatibilityVerified": false,
+                            "productionPublished": false,
+                            "sshAttemptsForLocalCandidate": 0,
+                            "newLinuxUnits": 0
                           }
                         }
                       }
