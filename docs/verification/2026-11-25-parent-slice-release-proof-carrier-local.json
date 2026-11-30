@@ -897,7 +897,27 @@
                                 "parentCleanupIndependentlyVerified": false,
                                 "nativeCompatibilityVerified": false,
                                 "proofCreated": false,
-                                "productionPublished": false
+                                "productionPublished": false,
+                                "readOnlyFollowupCandidate": {
+                                  "date": "2026-11-30",
+                                  "scope": "local inactive fixed failure followup",
+                                  "retainedInputsBound": 6,
+                                  "checkedSetupTransportDigestAgainstDriverReceipt": true,
+                                  "oldCollectorLackedSeparateHostState": true,
+                                  "localRegressionTestsPassed": 9,
+                                  "verifiesFixedFailedObserverAndOnlyTwoOutputs": true,
+                                  "nonloadingParentAndHostTableReadsOnly": true,
+                                  "hostAbsentClaimRequiresUnlistedUnitAndAbsentGroup": true,
+                                  "hostListedDescriptionDoesNotProveExactGeneration": true,
+                                  "readOnlyAttemptPending": true,
+                                  "maximumSshAttempts": 1,
+                                  "remoteTimeoutSeconds": 20,
+                                  "localTimeoutSeconds": 35,
+                                  "maximumNewUnits": 0,
+                                  "automaticRetry": false,
+                                  "remoteActionsDispatched": 0,
+                                  "productionPublished": false
+                                }
                               }
                             }
                           }
