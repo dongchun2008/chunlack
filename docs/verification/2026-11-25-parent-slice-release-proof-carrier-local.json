@@ -917,6 +917,26 @@
                                   "automaticRetry": false,
                                   "remoteActionsDispatched": 0,
                                   "productionPublished": false
+                                },
+                                "boundedFailureDiagnosticLocal": {
+                                  "date": "2026-11-30",
+                                  "scope": "local diagnostic reader only",
+                                  "originalObserverInnerErrorStillUnknown": true,
+                                  "knownStagePreservedWhenLabelUnrecognized": true,
+                                  "exactReviewedErrorLabelsDerivedFromPackagedObserverAndExistingParentDeadlines": 71,
+                                  "fixedObserverPhasesRecognized": 6,
+                                  "unknownErrorTextAndNestedFieldsNotExported": true,
+                                  "originalObservationAndTerminalIdentityChecksPreserved": true,
+                                  "unitOrFileMutationAdded": false,
+                                  "positiveAndNegativeParserTestsPassed": 5,
+                                  "repackagedSourceInputsVerified": 169,
+                                  "largestAdmittedNormalCommandBytes": 65338,
+                                  "commandLimitBytes": 65536,
+                                  "readOnlyFollowupStillPending": true,
+                                  "sshConnections": 0,
+                                  "nativeUnitsCreated": 0,
+                                  "nativeCompatibilityVerified": false,
+                                  "productionPublished": false
                                 }
                               }
                             }
