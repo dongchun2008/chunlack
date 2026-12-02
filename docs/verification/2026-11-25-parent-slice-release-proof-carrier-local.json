@@ -1125,7 +1125,13 @@
                                               "remoteActionsDispatched": 0,
                                               "automaticRetry": false,
                                               "nativeCompatibilityVerified": false,
-                                              "productionPublished": false
+                                              "productionPublished": false,
+                                              "exactRunOutputPathAudit": {
+                                                "exactPackagedProfilesChecked": 3,
+                                                "fixedOutputPathsMatched": 6,
+                                                "setupDirectoryReceiptsMatched": 3,
+                                                "collectorAttempted": false
+                                              }
                                             }
                                           }
                                         }
