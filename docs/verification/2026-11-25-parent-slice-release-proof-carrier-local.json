@@ -991,7 +991,15 @@
                                     "remoteActionsDispatched": 0,
                                     "workerExitCauseKnown": false,
                                     "nativeCompatibilityVerified": false,
-                                    "productionPublished": false
+                                    "productionPublished": false,
+                                    "upstreamWireAudit": {
+                                      "referenceVersion": "255.4",
+                                      "servicePropertiesMatched": 7,
+                                      "singlePropertyTextOutputContractChecked": true,
+                                      "checkoutVerifiedInactive": true,
+                                      "nativeHostProbePerformed": false,
+                                      "provesWorkerExitCause": false
+                                    }
                                   }
                                 }
                               }
