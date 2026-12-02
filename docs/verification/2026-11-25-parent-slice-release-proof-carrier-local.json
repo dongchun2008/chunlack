@@ -1049,7 +1049,28 @@
                                         "sshConnections": 0,
                                         "nativeUnitsCreated": 0,
                                         "nativeCompatibilityVerified": false,
-                                        "productionPublished": false
+                                        "productionPublished": false,
+                                        "rootStartCapabilityCandidate": {
+                                          "date": "2026-12-02",
+                                          "scope": "local combined root prestart and fixed root launch flags",
+                                          "priorRootPayloadProfileLackedFlag": true,
+                                          "priorReducedProfileComparisonIsSeparateEvidence": true,
+                                          "exactOnlyRootExecStartFlagChange": "no-setuid",
+                                          "fixedUidAndGidZeroUnchanged": true,
+                                          "existingCapabilityMask235AndNoNewPrivilegesRetained": true,
+                                          "execStopPostAndResourcesUnchanged": true,
+                                          "profileRegressionPassed": 1,
+                                          "nonloadingPrecheckRetained": true,
+                                          "nestedAndOuterProfileBytesMatched": true,
+                                          "fullLocalProofCarrierInputsChecked": true,
+                                          "payloadFilesRehashed": 169,
+                                          "largestAdmittedCommandBytes": 65338,
+                                          "inactiveEntryVerified": true,
+                                          "actualRootExecutionProven": false,
+                                          "sshConnections": 0,
+                                          "newLinuxUnits": 0,
+                                          "productionPublished": false
+                                        }
                                       }
                                     }
                                   }
