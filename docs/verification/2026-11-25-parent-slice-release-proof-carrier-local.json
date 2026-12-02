@@ -970,7 +970,29 @@
                                   "remoteWrites": 0,
                                   "automaticRetry": false,
                                   "nativeCompatibilityVerified": false,
-                                  "productionPublished": false
+                                  "productionPublished": false,
+                                  "workerExitReadOnlyCandidate": {
+                                    "date": "2026-12-02",
+                                    "scope": "inactive fixed worker exit collector",
+                                    "retainedReceiptsBound": 8,
+                                    "uploadDirectoryIdentityBound": true,
+                                    "exactHostUnitAndServicePropertyAllowlist": true,
+                                    "repeatedFailedStateAndTimestampWindowChecks": true,
+                                    "cgroupAbsenceRequired": true,
+                                    "onlyTwoFixedPrivateOutputs": true,
+                                    "maximumBytesPerOutput": 8192,
+                                    "maximumSshAttempts": 1,
+                                    "remoteTimeoutSeconds": 20,
+                                    "localTimeoutSeconds": 35,
+                                    "maximumNewUnits": 0,
+                                    "workerReadOnlyTestsPassed": 5,
+                                    "entryVerifiedInactive": true,
+                                    "automaticRetry": false,
+                                    "remoteActionsDispatched": 0,
+                                    "workerExitCauseKnown": false,
+                                    "nativeCompatibilityVerified": false,
+                                    "productionPublished": false
+                                  }
                                 }
                               }
                             }
