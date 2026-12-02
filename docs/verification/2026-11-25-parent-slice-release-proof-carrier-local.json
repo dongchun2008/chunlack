@@ -999,6 +999,37 @@
                                       "checkoutVerifiedInactive": true,
                                       "nativeHostProbePerformed": false,
                                       "provesWorkerExitCause": false
+                                    },
+                                    "workerExitReadOnlyResult": {
+                                      "date": "2026-12-02",
+                                      "scope": "one authorized read-only worker exit collection",
+                                      "accepted": true,
+                                      "sshAttempts": 1,
+                                      "remoteLimitSeconds": 20,
+                                      "localLimitSeconds": 35,
+                                      "elapsedSeconds": 3.511,
+                                      "checkedWorkerContextAgainstKnownRun": true,
+                                      "stdoutBytes": 486,
+                                      "stderrBytes": 0,
+                                      "workerPhase": "start",
+                                      "workerPrimaryError": "host_launch_manager_absence",
+                                      "workerExitKind": "exit-code",
+                                      "workerExitStatus": 1,
+                                      "workerCleanupConfirmed": true,
+                                      "workerCleanupErrors": 0,
+                                      "checkedExactPackagedStartAndAbsenceGuards": true,
+                                      "failedBeforeDispatchingRootStart": true,
+                                      "rootQueryLoadState": "not-found",
+                                      "specificRejectedPropertyKnown": false,
+                                      "protectedServicesUnchanged": true,
+                                      "transportClosed": true,
+                                      "localSocketDiagnostic10038Observed": true,
+                                      "newLinuxUnits": 0,
+                                      "unitActions": 0,
+                                      "remoteWrites": 0,
+                                      "automaticRetry": false,
+                                      "nativeCompatibilityVerified": false,
+                                      "productionPublished": false
                                     }
                                   }
                                 }
