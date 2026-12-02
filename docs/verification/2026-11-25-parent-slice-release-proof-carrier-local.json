@@ -1069,7 +1069,41 @@
                                           "actualRootExecutionProven": false,
                                           "sshConnections": 0,
                                           "newLinuxUnits": 0,
-                                          "productionPublished": false
+                                          "productionPublished": false,
+                                          "nativeRootStartRehearsal": {
+                                            "date": "2026-12-03",
+                                            "scope": "one authorized native isolation rehearsal",
+                                            "capacityRefreshAccepted": true,
+                                            "capacityRefreshSshAttempts": 1,
+                                            "nativeSshAttempts": 1,
+                                            "maximumNativeTemporaryUnitObjects": 6,
+                                            "actualCreatedUnitCountNotIndependentlyVerified": true,
+                                            "nativeLocalLimitSeconds": 950,
+                                            "elapsedSeconds": 43.561,
+                                            "exitCode": 1,
+                                            "setupCompleted": true,
+                                            "setupCleanupConfirmed": true,
+                                            "setupScopeEmptyConfirmed": true,
+                                            "outerObserverPhase": "wait",
+                                            "outerObserverExitCode": 1,
+                                            "outerObserverError": "observe_actor_normal_exit",
+                                            "outerObserverCleanupError": "watch_parent_release_unbound",
+                                            "parentReleaseVerified": false,
+                                            "sameConnectionReadOnlyEvidenceAccepted": true,
+                                            "observerInnerPhase": "wait_host",
+                                            "observerInnerError": null,
+                                            "observerInnerStdoutBytes": 493,
+                                            "observerInnerStderrBytes": 0,
+                                            "rootStartDispatchProven": false,
+                                            "actualRootBehaviorStillUnresolved": true,
+                                            "protectedServicesUnchanged": true,
+                                            "transportClosed": true,
+                                            "sdkThreadExited": true,
+                                            "automaticRetry": false,
+                                            "nativeCompatibilityVerified": false,
+                                            "proofCreated": false,
+                                            "productionPublished": false
+                                          }
                                         }
                                       }
                                     }
