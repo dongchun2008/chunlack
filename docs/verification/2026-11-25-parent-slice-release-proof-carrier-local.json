@@ -1102,7 +1102,31 @@
                                             "automaticRetry": false,
                                             "nativeCompatibilityVerified": false,
                                             "proofCreated": false,
-                                            "productionPublished": false
+                                            "productionPublished": false,
+                                            "jointReadOnlyFollowupCandidate": {
+                                              "date": "2026-12-03",
+                                              "scope": "inactive local preparation of a joint read-only failure collection",
+                                              "rehearsalReceiptsBound": 6,
+                                              "cleanupObservationRoles": 4,
+                                              "knownOutputFiles": 6,
+                                              "maximumBytesPerFile": 8192,
+                                              "maximumRawBytesTotal": 32768,
+                                              "queriesExistingManagerTableWithoutLoadingUnits": true,
+                                              "unitAndCgroupObservationRepeatedBeforeAndAfterReads": true,
+                                              "activeOrUnboundRecordsPreventDependentReads": true,
+                                              "threeTransferDirectoryIdentitiesBound": true,
+                                              "protectedServiceDifferencesSuppressCollectedLogs": true,
+                                              "fixtureTestsPassed": 4,
+                                              "entryVerifiedInactive": true,
+                                              "maximumSshAttempts": 1,
+                                              "remoteTimeoutSeconds": 20,
+                                              "localTimeoutSeconds": 35,
+                                              "maximumNewUnits": 0,
+                                              "remoteActionsDispatched": 0,
+                                              "automaticRetry": false,
+                                              "nativeCompatibilityVerified": false,
+                                              "productionPublished": false
+                                            }
                                           }
                                         }
                                       }
