@@ -1029,7 +1029,28 @@
                                       "remoteWrites": 0,
                                       "automaticRetry": false,
                                       "nativeCompatibilityVerified": false,
-                                      "productionPublished": false
+                                      "productionPublished": false,
+                                      "nonloadingRootStartCandidate": {
+                                        "date": "2026-12-02",
+                                        "scope": "local inactive fixed root-unit inventory precheck",
+                                        "originalFailureReproducedWithSyntheticMissingUnitDescription": true,
+                                        "specificRejectedLivePropertyStillUnknown": true,
+                                        "prestartOnlyUsesExactNonloadingManagerInventoryAndAnchoredAbsentChildGroup": true,
+                                        "queryFailureMalformedResponseExistingUnitExistingGroupRefused": true,
+                                        "originalStartModeFailRetained": true,
+                                        "postStartIdentityCapabilityResourceAndCleanupChecksRetained": true,
+                                        "initialAssemblyRejectedDifferentWorkingTreeSource": true,
+                                        "rebaseUsedExactPriorPackedLauncherBytes": true,
+                                        "localPrestartRegressionTestsPassed": 4,
+                                        "payloadFilesRehashed": 169,
+                                        "largestAdmittedCommandBytes": 65338,
+                                        "commandLimitBytes": 65536,
+                                        "inactiveEntryVerified": true,
+                                        "sshConnections": 0,
+                                        "nativeUnitsCreated": 0,
+                                        "nativeCompatibilityVerified": false,
+                                        "productionPublished": false
+                                      }
                                     }
                                   }
                                 }
