@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-15",
+  "scope": "Offline handoff checks using the frozen candidate and a historical read-only sample.",
+  "checks": {
+    "total": 22,
+    "passed": 22,
+    "failed": 0,
+    "skipped": 0,
+    "method": "Local simulations with injected failures. One test used real exclusive writes and readback in a private temporary directory. No live installation."
+  },
+  "historicalEvidence": {
+    "freshnessRechecked": true,
+    "oldObservationRejectedForLiveUse": true,
+    "sourceReservationHashMatched": true,
+    "directoryTypesCheckedSeparately": true
+  },
+  "handoff": {
+    "retainedHashesFromPreparation": 13,
+    "additionsInOrder": [
+      "schema-compatibility-report.json",
+      "settings.json"
+    ],
+    "rejectExistingOrPartial": true,
+    "recheckAfterEachFile": true,
+    "syntheticInventory": true,
+    "liveFullInventoryChecked": false
+  },
+  "resultChecks": {
+    "expectedPhasesFromFrozenGate": 9,
+    "startAckAcceptedAsRelease": false,
+    "rollbackReportedAsRelease": false,
+    "requiresIndependentBindingAndCleanup": true
+  },
+  "limits": {
+    "sshConnections": 0,
+    "unitsStarted": 0,
+    "serviceChanges": 0,
+    "productionPublished": false,
+    "productionReady": false
+  },
+  "pending": [
+    "Separate maintenance approval",
+    "Fresh live checks of capacity, proof lifetime and inventory",
+    "Verified backup and live service acceptance"
+  ]
+}
