@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-15",
+  "scope": "Offline verification of the proof carrier and proof validator with the updated compatibility worker.",
+  "reproduction": "The prior carrier refused the new worker sources. The prior validator separately rejected their context.",
+  "change": {
+    "modules": 2,
+    "replacedDigestsPerModule": 2,
+    "otherModuleBytesUnchanged": true,
+    "staticInventory": 200
+  },
+  "verification": {
+    "passed": 10,
+    "failed": 0,
+    "skipped": 0,
+    "contextSourceHashesChecked": 22,
+    "mode": "Synthetic in-memory packet with public source shapes and unusable placeholders. The real module checks were invoked.",
+    "refusals": [
+      "mixed worker revisions",
+      "corrupt packet manifest",
+      "placeholder materials",
+      "source inventory drift",
+      "wrong verifier baseline"
+    ]
+  },
+  "limits": {
+    "sshConnections": 0,
+    "unitsCreated": 0,
+    "productionReady": false,
+    "productionPublished": false,
+    "proofGenerated": false,
+    "authorizationChanged": false
+  }
+}
