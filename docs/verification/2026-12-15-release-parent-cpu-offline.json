@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-15",
+  "scope": "Offline source comparison, simulated manager commands and inactive preparation packaging.",
+  "finding": "The frozen worker requests 20 percent of one CPU. Its readability check also sets its own parent slice to 10 percent. The parent limit constrains the worker even after the probe exits.",
+  "percentOfOneCpu": {
+    "original": {
+      "parent": 10,
+      "worker": 20,
+      "probe": 10
+    },
+    "localCandidate": {
+      "parent": 20,
+      "worker": 20,
+      "probe": 10
+    }
+  },
+  "changedScope": {
+    "functionalLinesInPrivateController": 2,
+    "dependentControlPins": 4,
+    "productFilesUnchanged": 66,
+    "outerSourcePinsOnly": 5,
+    "sourceManifestMembers": 93,
+    "preparationInputs": 10
+  },
+  "checks": {
+    "controller": 13,
+    "sourceArchive": 10,
+    "inactiveEntry": 6,
+    "total": 29,
+    "passed": 29,
+    "failed": 0,
+    "skipped": 0
+  },
+  "evidence": {
+    "simulatedManagerOnly": true,
+    "freshTag": true,
+    "priorProofReusable": false,
+    "priorPreparedInputsReusable": false,
+    "explicitExecutionDenied": true,
+    "verifiedLiveQuota": false
+  },
+  "limits": {
+    "sshConnections": 0,
+    "unitsCreated": 0,
+    "productionReady": false,
+    "productionPublished": false,
+    "applicationServicesModified": false,
+    "approvalsChanged": false
+  },
+  "pending": [
+    "Refresh read-only observations before preparing a separate inactive candidate.",
+    "Generate a new compatibility report bound to the new controller.",
+    "Verify the effective quota, successful switch, rollback and cleanup in isolation before requesting maintenance."
+  ]
+}
