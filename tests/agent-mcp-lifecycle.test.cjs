@@ -8,7 +8,7 @@ const {createPilotMcp} = require('../integrations/mcp/pilot-server.cjs');
 
 // Contract: MCP 2025-11-25 lifecycle and Streamable HTTP, not vendor acceptance.
 // Real JWT verifier, authority, gateway and HTTP handler; only JWKS is synthetic.
-async function fixture(t, {beforeDiscover} = {}) {
+async function fixture(t, {beforeDiscover, agentOAuth} = {}) {
   const cleanups = []; let mcp;
   t.after(async () => {
     await mcp?.close();
@@ -22,7 +22,7 @@ async function fixture(t, {beforeDiscover} = {}) {
   const grant = r.authority.grant(r.actor('alice', 'a'), {
     subject: '11111111-1111-4111-8111-111111111111', clientId: 'native-client',
     workspaceId: r.workspaces.a.id, nodeId: browser.id, scopes: ['task.read'], expiresAt: r.now() + 600000});
-  mcp = createPilotMcp({store: r.gateway, workspaceAccess: r.access,
+  mcp = createPilotMcp({store: r.gateway, workspaceAccess: r.access, agentOAuth,
     resolvePrincipal: token => r.gateway.authenticate(token),
     resolveAgentConnections: async token => { if (beforeDiscover) await beforeDiscover(); return r.authority.discover(token); },
     resolveAgentPrincipal: async (token, selection) =>
@@ -43,6 +43,31 @@ async function fixture(t, {beforeDiscover} = {}) {
 const initialize = {jsonrpc: '2.0', id: 1, method: 'initialize', params: {
   protocolVersion: '2025-11-25', capabilities: {}, clientInfo: {name: 'local-contract-test', version: '1.0.0'}}};
 const initialized = {jsonrpc: '2.0', method: 'notifications/initialized'};
+
+test('a valid token without a usable grant stays forbidden without an OAuth challenge', {timeout: 15000}, async t => {
+  const f = await fixture(t, {agentOAuth: {enabled: true, issuer: 'https://pocket.example.test',
+    resource: 'https://agents.example.test/mcp'}});
+  const list = {jsonrpc: '2.0', id: 7, method: 'tools/call', params: {name: 'chunlack_connections_list', arguments: {}}};
+  const token = f.token(['task.read']);
+  assert.equal((await f.request(list, {token})).status, 200);
+  f.authority.revoke(f.actor('alice', 'a'), {workspaceId: f.workspaces.a.id, grantId: f.grant.id});
+  for (const body of [list, initialize, initialized, ...['tools/list', 'server/discover', 'ping'].map(
+    method => ({jsonrpc: '2.0', id: 8, method, params: {}})), undefined]) {
+    const result = await f.request(body, {token, method: body ? 'POST' : 'GET'});
+    assert.equal(result.status, 403);
+    assert.equal(result.headers.get('www-authenticate'), null);
+    assert.equal(body ? result.json.error.data.reason : result.json.error, 'no_active_grant');
+    assert.equal(result.json.result, undefined);
+    assert.ok(!result.text.includes(f.grant.id));
+  }
+  const missing = await f.request(list, {token: f.token(['task.result'])});
+  assert.equal(missing.status, 403);
+  assert.match(missing.headers.get('www-authenticate'), /scope="openid task.read", error="insufficient_scope"/);
+  const invalid = await f.request(list, {token: 'invalid.signature.token'});
+  assert.equal(invalid.status, 401);
+  assert.match(invalid.headers.get('www-authenticate'), /error="invalid_token"/);
+  assert.equal(f.human('alice', 'a', h => h.getTask(f.task.taskId)).status, 'queued');
+});
 
 test('request metadata is accepted across lifecycle, discovery and scoped reads without changing the request', {timeout: 15000}, async t => {
   const f = await fixture(t);

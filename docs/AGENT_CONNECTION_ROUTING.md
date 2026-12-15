@@ -95,6 +95,13 @@ revalidate the encrypted grant binding, including after asynchronous DNS.
 - Generic discovery requires `task.read`; a write-only token cannot enumerate
   connections. It may use an already-known grant only for an authorized scoped
   operation. Setup must include read permission when discovery is required.
+- When a verified token has the required read scope but discovery finds no
+  usable workspace grant, the MCP endpoint returns HTTP 403 with
+  `no_active_grant` and omits the OAuth challenge. Check the workspace,
+  node and grant lifetime before attempting another login. This response
+  reveals no grant identifiers. Older deployments may report
+  `insufficient_scope` in this case. An actual missing token scope still
+  produces a 403 challenge and invalid tokens still receive 401.
 - Current authentication error normalization may return HTTP 401 on exhausted
   verification budget. Clients must not retry aggressively or interpret that
   response as permission to choose a different connection.

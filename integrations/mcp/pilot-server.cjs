@@ -77,7 +77,9 @@ function createPilotMcp({store,artifacts,uploads,resolvePrincipal,resolveAgentPr
         try{
           if(auth.length>8192)P.fail('unauthorized',401);
           current=await resolveAgentConnections(auth);
-          if(!current?.connections?.length)P.fail('insufficient_scope',403);
+          if(!Array.isArray(current?.connections))P.fail('unauthorized',401);
+          // A verified token cannot acquire a local workspace grant by requesting more OAuth scopes.
+          if(!current.connections.length)return error(requestId,-32003,'no_active_grant');
         }catch(e){return error(requestId,e.code==='insufficient_scope'?-32003:-32001,e.code==='insufficient_scope'?'insufficient_scope':'unauthorized');}
         if(closed)P.fail('mcp_closed',503);
         const params=request.params||{};let result;
@@ -161,7 +163,7 @@ function createPilotMcp({store,artifacts,uploads,resolvePrincipal,resolveAgentPr
         const reply=await handleRpc({jsonrpc:'2.0',id:0,method:'ping'},token);
         if(reply.error){
           const status=reply.error.code===-32001?401:reply.error.code===-32003?403:400;
-          send(status,{error:reply.error.data.reason},{scope:status===403?'task.read':undefined,invalidToken:status===401});
+          send(status,{error:reply.error.data.reason},{scope:reply.error.data.reason==='insufficient_scope'?'task.read':undefined,invalidToken:status===401});
         }else send(405,{error:'method_not_allowed'});
         req.resume();return;
       }
@@ -171,7 +173,7 @@ function createPilotMcp({store,artifacts,uploads,resolvePrincipal,resolveAgentPr
       if(reply===null){send(202);return;}
       const notification=request&&typeof request==='object'&&!Object.hasOwn(request,'id');
       const status=reply.error?.code===-32001?401:reply.error?.code===-32003?403:reply.error&&(notification||reply.error.code===-32600)?400:200;
-      send(status,notification&&reply.error?{jsonrpc:'2.0',error:reply.error}:reply,{scope:reply.error?.code===-32003?requestScope(request):undefined,invalidToken:reply.error?.code===-32001});
+      send(status,notification&&reply.error?{jsonrpc:'2.0',error:reply.error}:reply,{scope:reply.error?.data?.reason==='insufficient_scope'?requestScope(request):undefined,invalidToken:reply.error?.code===-32001});
     }catch(e){req.resume();send(e instanceof P.GatewayError?e.status:400,{error:'invalid_request'});}
   });server.maxConnections=16;server.requestTimeout=40000;server.headersTimeout=10000;server.keepAliveTimeout=1000;server.on('connection',s=>{sockets.add(s);s.on('close',()=>sockets.delete(s));});const listen=server.listen.bind(server);server.listen=(...args)=>{if(args[1]!=='127.0.0.1')P.fail('loopback_binding_required');return listen(...args);};
   async function close(){if(closed)return;closed=true;for(const socket of sockets)socket.destroy();if(server.listening)await new Promise(resolve=>server.close(resolve));}
