@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-15",
+  "scope": "Offline compatibility worker source alignment for the inactive parent quota candidate.",
+  "comparison": {
+    "staticEntries": 200,
+    "productFilesUnchanged": 66,
+    "sourceFiles": 133,
+    "baseSourceChanges": 11,
+    "baseManifestChanges": 1,
+    "additionalWorkerScriptsWithPinUpdates": 7,
+    "pinReplacements": 13,
+    "priorRequestOrProofReused": false
+  },
+  "verification": {
+    "initialPassed": 9,
+    "initialFailures": 1,
+    "initialCause": "Loader fixture omitted the release controller imported by the gate. Replaced the partial fixture with the complete source set.",
+    "finalPassed": 10,
+    "finalFailed": 0,
+    "finalSkipped": 0,
+    "coverage": [
+      "Check both input archives and the static inventory.",
+      "Reject stale references at all 13 dependency edges, duplicate pins, other edits, product changes and old catalog injection.",
+      "Run the worker's fixed source loader locally and reject subsequent file drift."
+    ]
+  },
+  "limits": {
+    "sshConnections": 0,
+    "unitsCreated": 0,
+    "productionReady": false,
+    "productionPublished": false,
+    "newLiveCompatibilityVerified": false,
+    "credentialsOrGrantsChanged": false
+  },
+  "remaining": [
+    "Prepare a separate inactive candidate after a fresh read-only preflight.",
+    "Build the live catalog only from matching new evidence. Isolated compatibility checks and maintenance remain separate."
+  ]
+}
