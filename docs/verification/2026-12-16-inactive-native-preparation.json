@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-16",
+  "scope": "Native preparation of the inactive candidate with revised parent CPU quota. No release.",
+  "preflight": {
+    "localSeconds": 5.286,
+    "localLimitSeconds": 35,
+    "remoteLimitSeconds": 20,
+    "units": 0,
+    "liveSourceFiles": 57,
+    "sourceConfigRuntimeDependenciesMatched": true,
+    "capacityAndTargetsChecked": true,
+    "baselineUnchanged": true
+  },
+  "preparation": {
+    "localSeconds": 154.065,
+    "localLimitSeconds": 310,
+    "remoteSeconds": 151.361,
+    "remoteLimitSeconds": 280,
+    "unitLimitSeconds": 240,
+    "memoryMiB": 192,
+    "cpuPercentOfOneCore": 20,
+    "tasksMax": 32,
+    "swapBytes": 0,
+    "privateNetwork": true,
+    "nice": 10,
+    "cpuWeight": 10,
+    "unitAttempts": 1,
+    "normalExit": true,
+    "unitEmptyVerified": true,
+    "sshCleanupConfirmed": true,
+    "protectedBaselineUnchanged": true,
+    "sourceAndPrivateInputsUnchanged": true,
+    "productFiles": 66,
+    "releaseFiles": 11,
+    "markers": 2,
+    "controlHashesMatched": 6,
+    "allocationBoundBytes": 55586816,
+    "settingsSealed": false,
+    "capacityDatabaseQueries": 0
+  },
+  "limits": {
+    "sshConnections": 2,
+    "automaticRetry": false,
+    "productionReady": false,
+    "productionPublished": false,
+    "actualModelCalls": 0,
+    "externalAgentCalls": 0,
+    "compatibilityProofCreated": false
+  },
+  "remaining": [
+    "Obtain current reservation, five candidate materials and capacity evidence before isolated database compatibility checks.",
+    "Validate effective controller quota under load, cutover, recovery and cleanup separately. Maintenance requires new approval."
+  ]
+}
