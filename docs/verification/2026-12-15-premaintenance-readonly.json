@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-15",
+  "scope": "Read-only pre-maintenance observation. No release decision.",
+  "transport": {
+    "connections": 1,
+    "cleanExit": true,
+    "retries": 0,
+    "localLimitSeconds": 35,
+    "remoteLimitSeconds": 20,
+    "remoteSecondsBeforeFinalBaseline": 3.5926681999117136
+  },
+  "guards": {
+    "servicesCompared": 4,
+    "serviceBaselinesUnchanged": true,
+    "configHashesUnchanged": true,
+    "inactiveArtifactsAbsentAtSamples": true,
+    "unitsCreated": 0,
+    "remoteWrites": 0,
+    "businessDatabaseQueries": 0
+  },
+  "capacity": {
+    "status": "capacity-inputs-bound-only",
+    "estimatedSpaceSufficient": true,
+    "requiredFreeBytes": 536870912,
+    "minimumFreeBytesObserved": 26799812608,
+    "requiredFreeInodes": 3104,
+    "minimumFreeInodesObserved": 2220385,
+    "releaseCapacityAccepted": false
+  },
+  "comparison": {
+    "matchedAgainstPreparationReceipt": 10,
+    "candidateMaterialsLiveChecked": 5,
+    "retainedFilesIncludingMarkers": 13,
+    "plannedAdditionsOnly": [
+      "schema-compatibility-report.json",
+      "settings.json"
+    ],
+    "offlineChecksPassed": 7,
+    "fullRemoteRehashPerformed": false
+  },
+  "remaining": [
+    "Refresh time-sensitive evidence and verify full retained inventory before any change.",
+    "Require separate maintenance approval, live release checks and a consistent backup."
+  ],
+  "productionPublished": false,
+  "productionReady": false
+}
