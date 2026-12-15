@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-15",
+  "scope": "Local handoff of verified native proof to the original frozen bilingual release candidate",
+  "archiveMemberCount": 12,
+  "productFilesVerified": 66,
+  "approvedFileDifferences": 20,
+  "reportBytesMatched": true,
+  "controllerBindingsMatched": true,
+  "i18nBindingsChecked": 7,
+  "hashEntriesChecked": 11,
+  "mutatedReportRejected": true,
+  "missingReportHashRejected": true,
+  "extraMcpChangeRejected": true,
+  "mcpPatchIncluded": false,
+  "preflightMinimumProofLifeSeconds": 300,
+  "sshConnectionsForHandoff": 0,
+  "productionPublished": false,
+  "productionReady": false,
+  "notice": "The native report applies only to this frozen product. Recheck live state and proof freshness before any maintenance. This audit did not perform a deployment, backup or rollback."
+}
