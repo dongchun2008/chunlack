@@ -1,0 +1,64 @@
+{
+  "scope": "Isolated native database compatibility and proof reader only. No production deployment.",
+  "preflight": {
+    "exitCode": 0,
+    "wallSeconds": 12.406,
+    "remoteLimitSeconds": 20,
+    "localLimitSeconds": 35,
+    "newUnits": 0
+  },
+  "native": {
+    "maxTemporaryUnits": 6,
+    "localLimitSeconds": 950,
+    "driverElapsedSeconds": 112.269,
+    "automaticRetry": false,
+    "phaseResponseDigestsChecked": 6,
+    "protectedServiceBaselinesMatched": 4,
+    "setupScopeEmpty": true,
+    "observerNormalExit": true,
+    "parentReleased": true,
+    "proofFilesVerified": [
+      "context",
+      "job",
+      "receipt",
+      "report"
+    ],
+    "originalFullValidatorCalled": true,
+    "reportSha256": "1a83f96bbac690860a4ff247db45c4e3b98ccbc95a965a2723c1804af08f5f81",
+    "createdUtc": "2026-12-15T14:02:45.448+00:00",
+    "expiresUtc": "2026-12-15T15:02:45.448+00:00",
+    "validatorMinimumRemainingSeconds": 300,
+    "nativeCompatibilityVerified": true,
+    "transportCleanupConfirmed": true,
+    "sdkThreadExitConfirmed": true,
+    "simulation": false,
+    "productionReady": false,
+    "productionPublished": false
+  },
+  "copies": {
+    "databaseCount": 3,
+    "schemaPreserved": true,
+    "boots": [
+      {
+        "runtime": "candidate",
+        "cleanClose": true,
+        "privateNodeReadChecked": true,
+        "validForwardedNodeDenied": true
+      },
+      {
+        "runtime": "previous",
+        "cleanClose": true,
+        "privateNodeReadChecked": true,
+        "validForwardedNodeDenied": true
+      }
+    ],
+    "networkIsolated": true,
+    "actualModelCalls": false,
+    "applicationConsistentSnapshot": false,
+    "rollbackBackup": false
+  },
+  "limitations": [
+    "Point-in-time proof on individual database copies only. Not a restoration or release approval.",
+    "The separate local MCP error mapping change is outside the verified package. No external agent task was executed."
+  ]
+}
