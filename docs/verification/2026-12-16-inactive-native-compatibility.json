@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-16",
+  "scope": "Native compatibility on individual database copies for the inactive candidate. No switch, rollback or production deployment.",
+  "offline": {
+    "hostCases": 5,
+    "alteredReportFieldsRejected": 7,
+    "alteredRequestFieldsRejected": 7,
+    "simulatedDriverCases": 3,
+    "formalHandoffCases": 3,
+    "approvalGrantedBySimulation": false
+  },
+  "refresh": {
+    "localSeconds": 7.223,
+    "remoteElapsedSeconds": 3.6726228278130293,
+    "localLimitSeconds": 35,
+    "remoteLimitSeconds": 20,
+    "unitsUsed": 0,
+    "servicesCompared": 4,
+    "baselineUnchanged": true,
+    "materialHashesChecked": 5,
+    "reservationMatched": true,
+    "remoteWrites": 0,
+    "databaseQueries": 0
+  },
+  "native": {
+    "driverSeconds": 109.301,
+    "localSeconds": 109.458,
+    "nativeCompatibilityVerified": true,
+    "phaseResponsesVerified": 6,
+    "setupScopeEmpty": true,
+    "observerNormalExit": true,
+    "parentReleased": true,
+    "servicesUnchanged": true,
+    "sshCleanupConfirmed": true,
+    "sdkStopped": true,
+    "simulated": false
+  },
+  "proof": {
+    "originalValidatorAccepted": true,
+    "fileBytes": {
+      "context": 317,
+      "job": 3896,
+      "receipt": 622,
+      "report": 2668
+    },
+    "created": "2026-12-16T07:06:08.398+08:00",
+    "expires": "2026-12-16T08:06:08.398+08:00",
+    "minimumRemainingSeconds": 300,
+    "controllerAndConfigFields": 7,
+    "databaseCount": 3,
+    "schemaPreserved": true,
+    "networkIsolated": true,
+    "nonRootProcesses": 2,
+    "boots": [
+      {
+        "runtime": "candidate",
+        "cleanClose": true,
+        "privateNodeReadChecked": true,
+        "validForwardedNodeDenied": true
+      },
+      {
+        "runtime": "previous",
+        "cleanClose": true,
+        "privateNodeReadChecked": true,
+        "validForwardedNodeDenied": true
+      }
+    ],
+    "applicationConsistentSnapshot": false,
+    "rollbackBackup": false
+  },
+  "limits": {
+    "sshConnections": 2,
+    "maxTemporaryUnitsIncludingSlice": 6,
+    "localLimitSeconds": 950,
+    "workGroup": {
+      "memoryMiB": 192,
+      "cpuPercent": 20,
+      "tasks": 32
+    },
+    "observer": {
+      "memoryMiB": 96,
+      "cpuPercent": 10,
+      "tasks": 16
+    },
+    "zeroSwap": true,
+    "automaticRetry": false,
+    "productionReady": false,
+    "productionPublished": false,
+    "realModelCalls": 0
+  },
+  "remaining": [
+    "Exercise the revised effective CPU quota, successful switch and failure recovery in isolation.",
+    "Before maintenance verify current evidence and prepare an application-consistent backup."
+  ]
+}
