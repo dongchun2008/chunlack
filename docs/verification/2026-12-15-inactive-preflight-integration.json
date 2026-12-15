@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-15",
+  "scope": "Offline integration of the inactive preparation preflight after parent CPU alignment.",
+  "change": "Check storage and three unused destination names during the initial read-only observation. Retain the independent capacity check immediately before upload. Match the proposed controller sources without changing the expected live baseline.",
+  "verification": {
+    "tests": 19,
+    "passed": 19,
+    "failed": 0,
+    "skipped": 0,
+    "mode": "Synthetic filesystems, injected observer failures and in-memory transport fixtures. No live evidence or service interaction.",
+    "covered": [
+      "refusal on symlinks, occupied names or inaccessible targets",
+      "parent identity drift, storage and inode exhaustion",
+      "initial failure reaches the outer result and final service comparison",
+      "stale or modified receipts rejected",
+      "inactive and missing-approval paths denied"
+    ]
+  },
+  "precheck": {
+    "remoteLimitSeconds": 20,
+    "localLimitSeconds": 35,
+    "unitAllowance": 0,
+    "activated": false
+  },
+  "limits": {
+    "sshConnections": 0,
+    "unitsCreated": 0,
+    "productionReady": false,
+    "productionPublished": false,
+    "credentialsOrGrantsChanged": false
+  },
+  "pending": [
+    "Live read-only checks and conditional native preparation require separate approval.",
+    "Fresh compatibility and isolated switch and rollback tests remain outstanding."
+  ]
+}
