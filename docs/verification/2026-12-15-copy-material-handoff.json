@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-15",
+  "scope": "Offline handoff from preparation to material validation for the updated quota candidate.",
+  "changes": [
+    "Bind the inactive collector to the updated preparation operator.",
+    "Bind the receiver to the 200-entry static archive and its source manifest.",
+    "Verify the collector and receiver digests at the audit boundary."
+  ],
+  "verification": {
+    "originalCases": 36,
+    "integrationCases": 6,
+    "passed": 42,
+    "failed": 0,
+    "skipped": 0,
+    "mode": "Synthetic preparation, capacity and configuration data, stubbed transport and blocked network and process startup.",
+    "covered": [
+      "Reconstruct candidate inputs and check controller and language bindings.",
+      "Match receiver, operator, collector and verifier identities.",
+      "Reject stale capacity, old manifest, material drift, authorization or boot order changes."
+    ],
+    "testCorrections": "The prior manifest was refused at request scope. Matched its exact error code in the test and corrected a quoting error in the generated test script before rerunning the six cases."
+  },
+  "limits": {
+    "sshConnections": 0,
+    "unitsCreated": 0,
+    "productionReady": false,
+    "productionPublished": false,
+    "credentialOrGrantChanges": false,
+    "liveMaterialsVerified": false,
+    "compatibilityProofIssued": false
+  },
+  "remaining": "A successful new preparation, current evidence and native validation are required before maintenance."
+}
