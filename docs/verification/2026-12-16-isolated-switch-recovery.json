@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-16",
+  "scope": "Isolated process switch and rollback only, no deployment.",
+  "offline": {
+    "packageFiles": 164,
+    "boundLiveFiles": 57,
+    "boundCandidateFiles": 66,
+    "targetedPassed": 15,
+    "priorReceiptReplays": 3,
+    "negativeControls": 22,
+    "formalParentRequestSimulatedPercent": 20,
+    "oldTenPercentResponseRejected": true
+  },
+  "preflight": {
+    "readOnly": true,
+    "accepted": true,
+    "createdUnits": 0,
+    "fourServicesActive": true,
+    "elapsedSeconds": 2.586
+  },
+  "native": {
+    "accepted": true,
+    "stages": [
+      {
+        "phase": "prepare",
+        "kernelSeconds": 38.217406,
+        "totalSeconds": 39.462,
+        "peakMiB": 95.766,
+        "swapBytes": 0,
+        "exit": 0,
+        "scopeEmpty": true,
+        "scopeRemovedAtCheck": true
+      },
+      {
+        "phase": "success",
+        "kernelSeconds": 62.852653,
+        "totalSeconds": 65.288,
+        "peakMiB": 111.59,
+        "swapBytes": 0,
+        "exit": 0,
+        "scopeEmpty": true,
+        "scopeRemovedAtCheck": false,
+        "cpuObserved": {
+          "effectivePercent": 20,
+          "parent": "max 100000",
+          "service": [
+            20000,
+            100000
+          ]
+        },
+        "simulatedOutageSeconds": 39.197
+      },
+      {
+        "phase": "rollback",
+        "kernelSeconds": 66.687126,
+        "totalSeconds": 67.83,
+        "peakMiB": 110.695,
+        "swapBytes": 0,
+        "exit": 0,
+        "scopeEmpty": true,
+        "scopeRemovedAtCheck": false,
+        "cpuObserved": {
+          "effectivePercent": 20,
+          "parent": "max 100000",
+          "service": [
+            20000,
+            100000
+          ]
+        },
+        "rollbackTransactionSeconds": 42.786,
+        "lateWriteRetained": true
+      }
+    ],
+    "orderedServices": 3,
+    "implicitParentSlices": 2,
+    "verifiedRpcReceipts": 114,
+    "elapsedSeconds": 174.149,
+    "processGroupsEmpty": true,
+    "sshClosed": true,
+    "protectedServicesUnchanged": true,
+    "protectedDigestsUnchanged": true,
+    "previousAndCandidateBoot": true,
+    "tlsChecked": true,
+    "forwardedNodeRequestDenied": true,
+    "databaseCount": 3,
+    "copySourceReadOnly": true,
+    "originalRowsAndSchemaRetained": true,
+    "injectedFault": "after late write",
+    "recoveryVerified": true,
+    "modelCalls": 0,
+    "realAgentCalls": 0
+  },
+  "limits": {
+    "sshConnections": 2,
+    "automaticRetries": 0,
+    "stageSeconds": [
+      90,
+      180,
+      180
+    ],
+    "forwardSeconds": 55,
+    "recoveryTotalSeconds": 120,
+    "memoryMiB": 192,
+    "cpuSingleCorePercent": 20,
+    "tasksMax": 32,
+    "swapBytes": 0,
+    "networkIsolated": true,
+    "nice": 10,
+    "cpuWeight": 10,
+    "productionReady": false,
+    "productionPublished": false
+  },
+  "evidenceLimits": [
+    "The two isolated parent slices had no extra CPU cap. The service quota was one fifth of one core. The production parent was not started or measured.",
+    "Both parent cgroups were empty but still visible at the final checks. Directory removal was not verified.",
+    "The rollback duration covers the transaction including fault injection. It is not the recovery time after the fault.",
+    "Per-database copies do not constitute a coordinated backup of the running application.",
+    "Maintenance requires current proof, a fresh check of the production path and a consistent backup."
+  ]
+}
