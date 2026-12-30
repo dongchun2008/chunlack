@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-30",
+  "scope": "Single read-only release preflight for an inactive candidate.",
+  "offline": {
+    "checksPassed": 42,
+    "change": "The standalone reader uses the same SHA-256 calculation as the original helper. The frozen package and expected digests are unchanged.",
+    "checks": "The standalone configuration check was exercised with matching inputs, changed content for all three files, metadata drift and invalid file permissions."
+  },
+  "preflight": {
+    "accepted": true,
+    "sshConnections": 1,
+    "retries": 0,
+    "newUnits": 0,
+    "remoteWrites": 0,
+    "localSeconds": 2.0463,
+    "remoteSeconds": 0.1522,
+    "baselineServicesMatched": 4,
+    "publicListenerOwnerMatched": true,
+    "currentFiles": 57,
+    "candidateFiles": 66,
+    "releaseFiles": 13,
+    "candidateReservationVerified": true,
+    "configurationDigestsMatched": true,
+    "releaseTargetsFree": true,
+    "capacityAndInodesSufficient": true,
+    "rehearsalParentGroups": "Both visible and empty",
+    "transportClosed": true,
+    "clientWarning": "The local SSH client logged socket error 10038. The complete receipt, zero exit code and transport closure were verified."
+  },
+  "priorProofExpired": true,
+  "compatibilityRefreshed": false,
+  "consistentBackupCreated": false,
+  "productionReady": false,
+  "productionPublished": false,
+  "next": "Collect fresh capacity evidence and verify isolated database copies before considering maintenance."
+}
