@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-30",
+  "scope": "Isolated process switch, rollback and offline product comparison. No production deployment.",
+  "preflight": {
+    "readOnly": true,
+    "accepted": true,
+    "elapsedSeconds": 2.744
+  },
+  "isolatedRehearsal": {
+    "sshConnectionsIncludingPreflight": 2,
+    "automaticRetries": 0,
+    "temporaryServices": 3,
+    "parentSlices": 2,
+    "verifiedEvidenceFiles": 146,
+    "previousFiles": 57,
+    "candidateFiles": 66,
+    "changedFiles": 20,
+    "individualDatabaseCopies": 3,
+    "stages": [
+      {
+        "phase": "prepare",
+        "totalSeconds": 39.337,
+        "peakMiB": 148.793,
+        "swapBytes": 0,
+        "exit": 0,
+        "scopeEmpty": true,
+        "scopeRemovedAtCheck": true
+      },
+      {
+        "phase": "success",
+        "totalSeconds": 62.627,
+        "peakMiB": 110.492,
+        "swapBytes": 0,
+        "exit": 0,
+        "scopeEmpty": true,
+        "scopeRemovedAtCheck": false,
+        "simulatedOutageSeconds": 36.696
+      },
+      {
+        "phase": "rollback",
+        "totalSeconds": 67.482,
+        "peakMiB": 111.246,
+        "swapBytes": 0,
+        "exit": 0,
+        "scopeEmpty": true,
+        "scopeRemovedAtCheck": false,
+        "rollbackTransactionSeconds": 42.088,
+        "lateWriteRetained": true
+      }
+    ],
+    "switchRollbackCpuPctOfOneCore": 20,
+    "originalRowsAndSchemasPreserved": true,
+    "protectedServiceBaselinesMatched": 4,
+    "sshCleanupVerified": true,
+    "clientCloseWarning": "Both local SSH clients logged Windows socket error 10038 on close. Complete receipts, exit status and cleanup checks passed.",
+    "limits": {
+      "stageSecondsIncludingCleanup": [
+        90,
+        180,
+        180
+      ],
+      "forwardSeconds": 55,
+      "totalRecoveryBudgetSeconds": 120,
+      "memoryMiB": 192,
+      "tasksMax": 32,
+      "cpuPercentOfOneCore": 20,
+      "networkIsolated": true,
+      "swapBytes": 0
+    }
+  },
+  "offlineChecks": {
+    "inactiveMaintenanceTestsPassed": 172,
+    "mcpTestsPassed": 36,
+    "compositeTestsPassedPerVersion": 2,
+    "https": "The main host served seven byte-verified language and help assets. Requests to the agent host and web POST requests were rejected.",
+    "versionsDifferInOneProductFile": true,
+    "scopeGuardRejectedAdditionalFile": true,
+    "oauth": "With a valid token and no active workspace grant, the rehearsed build sent an insufficient-scope challenge during discovery. Only the separate local variant returned 403 no_active_grant without that challenge. Both builds denied task access after revocation.",
+    "livePluginLoginVerified": false
+  },
+  "evidenceLimits": [
+    "Tests used loopback endpoints and did not establish production listener ownership.",
+    "The two parent groups were empty but still visible at the final checks.",
+    "The rollback time includes fault injection. It measures the whole transaction.",
+    "The database copies do not establish application-wide backup consistency.",
+    "Fresh production checks and a current compatibility proof are still required."
+  ],
+  "productionReady": false,
+  "productionPublished": false,
+  "realModelsCalled": false,
+  "externalAgentsCalled": false
+}
