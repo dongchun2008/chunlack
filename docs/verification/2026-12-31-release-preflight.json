@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-31",
+  "scope": "One read-only release preflight of the same inactive candidate. No database copy or deployment.",
+  "preflight": {
+    "accepted": true,
+    "sshConnections": 1,
+    "retries": 0,
+    "newUnits": 0,
+    "remoteWrites": 0,
+    "localSeconds": 2.0395,
+    "remoteSeconds": 0.166,
+    "baselineServicesMatched": 4,
+    "publicListenerOwnerMatched": true,
+    "currentFiles": 57,
+    "candidateFiles": 66,
+    "releaseFiles": 13,
+    "candidateReservationVerified": true,
+    "configurationDigestsMatched": true,
+    "releaseTargetsFree": true,
+    "capacityAndInodesSufficient": true,
+    "rehearsalParentGroups": "Both visible and empty",
+    "transportClosed": true,
+    "clientWarning": "The SSH client logged socket error 10038. The complete receipt, zero exit code and transport closure were verified."
+  },
+  "priorProofExpired": true,
+  "compatibilityRefreshed": false,
+  "consistentBackupCreated": false,
+  "productionReady": false,
+  "productionPublished": false,
+  "next": "Fresh capacity evidence and isolated database compatibility verification are still required."
+}
