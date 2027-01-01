@@ -1,0 +1,89 @@
+{
+  "date": "2027-01-01",
+  "scope": "Fresh read-only evidence and isolated compatibility of individual database copies for the inactive candidate.",
+  "offline": {
+    "hostCases": 5,
+    "alteredReportFieldsRejected": 7,
+    "alteredRequestFieldsRejected": 7,
+    "simulatedDriverCases": 3,
+    "formalHandoffCases": 3,
+    "proofLoaderTests": 7
+  },
+  "refresh": {
+    "remoteElapsedSeconds": 3.7228,
+    "localSeconds": 7.461,
+    "remoteLimitSeconds": 20,
+    "localLimitSeconds": 35,
+    "readOnly": true,
+    "unitsUsed": 0,
+    "materialHashesChecked": 5,
+    "reservationMarkersChecked": 2,
+    "capacitySufficientAtCapture": true,
+    "serviceBaselineUnchanged": true,
+    "remoteWrites": 0,
+    "databaseQueries": 0
+  },
+  "native": {
+    "compatibilityVerified": true,
+    "localSeconds": 149.946,
+    "phaseResponsesVerified": 6,
+    "previousFiles": 57,
+    "candidateFiles": 66,
+    "releaseFiles": 13,
+    "verifiedControllers": 6,
+    "setupScopeEmpty": true,
+    "observerExitedNormally": true,
+    "parentReleased": true,
+    "cleanupConfirmed": true,
+    "protectedServicesUnchanged": 4,
+    "sshClosed": true,
+    "sdkStopped": true,
+    "diagnostic": "One client socket 10038 event was recorded. All six response digests and exit codes matched, and closure was confirmed. The cause remains undetermined."
+  },
+  "proof": {
+    "createdAt": "2027-01-01T09:16:02+08:00",
+    "expiresAt": "2027-01-01T10:16:02+08:00",
+    "schemaPreserved": true,
+    "databaseCount": 3,
+    "languageBindings": 7,
+    "boots": [
+      {
+        "runtime": "candidate",
+        "cleanClose": true,
+        "privateNodeReadChecked": true,
+        "validForwardedNodeDenied": true
+      },
+      {
+        "runtime": "previous",
+        "cleanClose": true,
+        "privateNodeReadChecked": true,
+        "validForwardedNodeDenied": true
+      }
+    ],
+    "applicationConsistentBackup": false,
+    "rollbackBackup": false
+  },
+  "limits": {
+    "sshConnections": 2,
+    "maxTemporaryUnitsIncludingSlice": 6,
+    "nativeLocalLimitSeconds": 950,
+    "workGroup": {
+      "memoryMiB": 192,
+      "cpuPercent": 20,
+      "tasks": 32
+    },
+    "observer": {
+      "memoryMiB": 96,
+      "cpuPercent": 10,
+      "tasks": 16
+    },
+    "zeroSwap": true,
+    "networkIsolated": true,
+    "automaticRetry": false,
+    "modelCalls": false
+  },
+  "productionReady": false,
+  "maintenanceAuthorized": false,
+  "productionPublished": false,
+  "next": "Refresh capacity at maintenance time. Enforce proof lifetime, service identity and backup gates before any release."
+}
