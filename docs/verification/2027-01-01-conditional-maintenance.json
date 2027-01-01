@@ -1,0 +1,80 @@
+{
+  "date": "2027-01-01",
+  "scope": "Conditional production maintenance of the public application and HTTPS ingress, including Chinese and English UI and help. The separate plugin patch was excluded.",
+  "status": "released",
+  "local": {
+    "regressionTests": 92,
+    "offlineHandoffVerified": true,
+    "oldConsentRejected": true,
+    "staleCapacityRejected": true,
+    "oneShotDeliveryChecked": true,
+    "simulatedDeliveryCases": 6
+  },
+  "compatibility": {
+    "nativeProofFrom": "2027-01-01T09:16:02+08:00",
+    "remainingSecondsAtDispatch": 2343.789,
+    "minimumRemainingSeconds": 400,
+    "extraRuns": 0
+  },
+  "refresh": {
+    "ssh": 1,
+    "readOnly": true,
+    "units": 0,
+    "localSeconds": 7.465,
+    "remoteSeconds": 3.902,
+    "limitsSeconds": {
+      "remote": 20,
+      "local": 35
+    },
+    "materialCount": 5,
+    "serviceBaselinesMatched": 4
+  },
+  "maintenance": {
+    "dispatchedAt": "2027-01-01T09:36:58+08:00",
+    "ssh": 1,
+    "receiptVerified": true,
+    "remoteSeconds": 58.779,
+    "interruptionSeconds": 43.407,
+    "forwardLimitSeconds": 55,
+    "recoveryLimitSeconds": 120,
+    "remoteLimitSeconds": 360,
+    "localLimitSeconds": 390,
+    "verifiedFiles": 79,
+    "launcherExitCode": 0,
+    "transportExitCode": 0,
+    "transportClosureConfirmed": true,
+    "limitsVerified": true,
+    "listenerCheckRequests": 3,
+    "temporaryProcessesCleared": true,
+    "unitState": "inactive",
+    "rollBackPerformed": false,
+    "automaticRetry": false
+  },
+  "safeguards": {
+    "consistentStoppedBackup": true,
+    "backupManifestChecked": true,
+    "databaseSchemas": 3,
+    "previousVersionRetained": true,
+    "existingApplicationConfigurationPreserved": true,
+    "credentialsChanged": false,
+    "grantChanges": false,
+    "legacyServiceUnchanged": true,
+    "relayServiceUnchanged": true,
+    "dnsChanges": false,
+    "portChanges": false
+  },
+  "verification": {
+    "publicApplicationAndIngressRunning": true,
+    "serverLocalHttpsHealthStatus": 200,
+    "publicListenerOwnershipChecked": true,
+    "discoveryAndDenialChecksPassed": true,
+    "serverProbeScope": "Certificate validation used the public host names with loopback resolution. This does not establish external reachability.",
+    "interactiveLoginTested": false
+  },
+  "diagnostics": {
+    "ssh": "A Windows socket 10038 warning appeared. The transport observed a successful remote exit, a complete verified receipt and confirmed closure. The warning cause is undetermined.",
+    "externalHealth": "Local Python TLS handshake ended before HTTP with SSLEOFError.",
+    "externalLogin": "Windows curl returned 35 before HTTP. The remaining asset checks stopped.",
+    "browser": "No interactive browser result was obtained."
+  }
+}
